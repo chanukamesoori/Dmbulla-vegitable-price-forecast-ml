@@ -1,0 +1,33 @@
+{
+  "catboost_d4.joblib": {
+    "sha256": "46d44e747a878caa8d73785dc3515dd1fd8ac7c8c380fab823ae368db17a8250",
+    "features": [
+      "vegetable",
+      "price_lkr_kg",
+      "horizon",
+      "origin_dow",
+      "target_dow",
+      "month_sin",
+      "month_cos",
+      "year"
+    ],
+    "name": "catboost_d4"
+  },
+  "weather_catboost.joblib": {
+    "sha256": "695f295ce4b5f0aebc3d1915949a144e2df5afadcb8ce7bd312e38deb0859b39",
+    "features": [
+      "vegetable",
+      "price_lkr_kg",
+      "horizon",
+      "origin_dow",
+      "target_dow",
+      "month_sin",
+      "month_cos",
+      "year",
+      "rain_cumulative_mm",
+      "rain_target_mm",
+      "temperature_mean_c"
+    ],
+    "name": "weather_catboost"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "validation": {
+    "persistence": {
+      "mae": 46.579,
+      "rmse": 84.568,
+      "wape_pct": 20.488,
+      "directional_accuracy_pct": 7.99,
+      "n": 7138
+    },
+    "linear": {
+      "mae": 49.221,
+      "rmse": 97.011,
+      "wape_pct": 21.65,
+      "directional_accuracy_pct": 52.3,
+      "n": 7138
+    },
+    "ridge": {
+      "mae": 49.141,
+      "rmse": 96.751,
+      "wape_pct": 21.615,
+      "directional_accuracy_pct": 52.35,
+      "n": 7138
+    },
+    "random_forest": {
+      "mae": 48.58,
+      "rmse": 85.273,
+      "wape_pct": 21.368,
+      "directional_accuracy_pct": 54.16,
+      "n": 7138
+    },
+    "gradient_boosting": {
+      "mae": 46.934,
+      "rmse": 83.095,
+      "wape_pct": 20.644,
+      "directional_accuracy_pct": 56.26,
+      "n": 7138
+    },
+    "catboost": {
+      "mae": 45.052,
+      "rmse": 80.657,
+      "wape_pct": 19.816,
+      "directional_accuracy_pct": 55.16,
+      "n": 7138
+    },
+    "catboost_d4": {
+      "mae": 44.91,
+      "rmse": 80.411,
+      "wape_pct": 19.754,
+      "directional_accuracy_pct": 55.16,
+      "n": 7138
+    },
+    "catboost_d6": {
+      "mae": 45.58,
+      "rmse": 81.423,
+      "wape_pct": 20.048,
+      "directional_accuracy_pct": 56.6,
+      "n": 7138
+    },
+    "weather_catboost": {
+      "mae": 44.864,
+      "rmse": 80.263,
+      "wape_pct": 19.733,
+      "directional_accuracy_pct": 55.66,
+      "n": 7138
+    }
+  },
+  "test": {
+    "persistence": {
+      "mae": 47.82,
+      "rmse": 75.427,
+      "wape_pct": 20.4,
+      "directional_accuracy_pct": 8.04,
+      "n": 8525
+    },
+    "catboost_d4": {
+      "mae": 47.572,
+      "rmse": 74.388,
+      "wape_pct": 20.294,
+      "directional_accuracy_pct": 52.5,
+      "n": 8525
+    },
+    "weather_catboost": {
+      "mae": 47.047,
+      "rmse": 73.268,
+      "wape_pct": 20.07,
+      "directional_accuracy_pct": 52.06,
+      "n": 8525
+    }
+  },
+  "groups": {
+    "catboost_d4": {
+      "vegetable": {
+        "Beans": {
+          "mae": 87.397,
+          "rmse": 119.97,
+          "wape_pct": 21.93,
+          "directional_accuracy_pct": 57.92,
+          "n": 1224
+        },
+        "Brinjal": {
+          "mae": 54.508,
+          "rmse": 73.211,
+          "wape_pct": 20.141,
+          "directional_accuracy_pct": 52.21,
+          "n": 1224
+        },
+        "Cabbage": {
+          "mae": 28.873,
+          "rmse": 38.525,
+          "wape_pct": 16.127,
+          "directional_accuracy_pct": 54.17,
+          "n": 1224
+        },
+        "Carrot": {
+          "mae": 66.101,
+          "rmse": 96.976,
+          "wape_pct": 21.045,
+          "directional_accuracy_pct": 56.81,
+          "n": 1211
+        },
+        "Pumpkin": {
+          "mae": 16.307,
+          "rmse": 21.914,
+          "wape_pct": 18.211,
+          "directional_accuracy_pct": 44.85,
+          "n": 1224
+        },
+        "Snake gourd": {
+          "mae": 30.66,
+          "rmse": 42.231,
+          "wape_pct": 17.099,
+          "directional_accuracy_pct": 52.09,
+          "n": 1194
+        },
+        "Tomato": {
+          "mae": 48.937,
+          "rmse": 76.023,
+          "wape_pct": 23.388,
+          "directional_accuracy_pct": 49.51,
+          "n": 1224
+        }
+      },
+      "horizon": {
+        "1": {
+          "mae": 33.476,
+          "rmse": 51.089,
+          "wape_pct": 14.495,
+          "directional_accuracy_pct": 50.64,
+          "n": 1396
+        },
+        "2": {
+          "mae": 39.394,
+          "rmse": 60.295,
+          "wape_pct": 16.865,
+          "directional_accuracy_pct": 49.36,
+          "n": 1013
+        },
+        "3": {
+          "mae": 44.704,
+          "rmse": 70.268,
+          "wape_pct": 18.807,
+          "directional_accuracy_pct": 51.59,
+          "n": 1041
+        },
+        "4": {
+          "mae": 48.392,
+          "rmse": 76.083,
+          "wape_pct": 20.446,
+          "directional_accuracy_pct": 53.39,
+          "n": 1032
+        },
+        "5": {
+          "mae": 49.751,
+          "rmse": 76.672,
+          "wape_pct": 21.118,
+          "directional_accuracy_pct": 52.69,
+          "n": 1021
+        },
+        "6": {
+          "mae": 54.655,
+          "rmse": 83.041,
+          "wape_pct": 23.37,
+          "directional_accuracy_pct": 53.77,
+          "n": 1354
+        },
+        "7": {
+          "mae": 58.532,
+          "rmse": 89.612,
+          "wape_pct": 25.006,
+          "directional_accuracy_pct": 54.86,
+          "n": 1668
+        }
+      },
+      "price_quartile": {
+        "(24.999, 115.0]": {
+          "mae": 17.763,
+          "rmse": 26.13,
+          "wape_pct": 19.552,
+          "directional_accuracy_pct": 49.56,
+          "n": 2258
+        },
+        "(115.0, 195.0]": {
+          "mae": 35.076,
+          "rmse": 51.336,
+          "wape_pct": 21.466,
+          "directional_accuracy_pct": 49.66,
+          "n": 2042
+        },
+        "(195.0, 315.0]": {
+          "mae": 50.309,
+          "rmse": 70.044,
+          "wape_pct": 19.402,
+          "directional_accuracy_pct": 52.7,
+          "n": 2148
+        },
+        "(315.0, 1100.0]": {
+          "mae": 89.431,
+          "rmse": 119.605,
+          "wape_pct": 20.58,
+          "directional_accuracy_pct": 58.31,
+          "n": 2077
+        }
+      },
+      "volatile_20pct": {
+        "mae": 83.932,
+        "rmse": 109.326,
+        "wape_pct": 34.982,
+        "directional_accuracy_pct": 62.09,
+        "n": 3361
+      }
+    },
+    "weather_catboost": {
+      "vegetable": {
+        "Beans": {
+          "mae": 86.071,
+          "rmse": 117.888,
+          "wape_pct": 21.598,
+          "directional_accuracy_pct": 58.58,
+          "n": 1224
+        },
+        "Brinjal": {
+          "mae": 54.278,
+          "rmse": 72.606,
+          "wape_pct": 20.056,
+          "directional_accuracy_pct": 50.25,
+          "n": 1224
+        },
+        "Cabbage": {
+          "mae": 28.985,
+          "rmse": 38.538,
+          "wape_pct": 16.19,
+          "directional_accuracy_pct": 52.45,
+          "n": 1224
+        },
+        "Carrot": {
+          "mae": 64.387,
+          "rmse": 94.586,
+          "wape_pct": 20.499,
+          "directional_accuracy_pct": 58.96,
+          "n": 1211
+        },
+        "Pumpkin": {
+          "mae": 16.267,
+          "rmse": 21.875,
+          "wape_pct": 18.166,
+          "directional_accuracy_pct": 45.92,
+          "n": 1224
+        },
+        "Snake gourd": {
+          "mae": 30.946,
+          "rmse": 42.515,
+          "wape_pct": 17.259,
+          "directional_accuracy_pct": 49.08,
+          "n": 1194
+        },
+        "Tomato": {
+          "mae": 48.187,
+          "rmse": 75.11,
+          "wape_pct": 23.03,
+          "directional_accuracy_pct": 49.18,
+          "n": 1224
+        }
+      },
+      "horizon": {
+        "1": {
+          "mae": 32.941,
+          "rmse": 49.928,
+          "wape_pct": 14.263,
+          "directional_accuracy_pct": 49.57,
+          "n": 1396
+        },
+        "2": {
+          "mae": 38.833,
+          "rmse": 59.105,
+          "wape_pct": 16.624,
+          "directional_accuracy_pct": 48.47,
+          "n": 1013
+        },
+        "3": {
+          "mae": 44.392,
+          "rmse": 69.556,
+          "wape_pct": 18.676,
+          "directional_accuracy_pct": 51.49,
+          "n": 1041
+        },
+        "4": {
+          "mae": 47.993,
+          "rmse": 75.286,
+          "wape_pct": 20.277,
+          "directional_accuracy_pct": 53.78,
+          "n": 1032
+        },
+        "5": {
+          "mae": 49.246,
+          "rmse": 75.52,
+          "wape_pct": 20.904,
+          "directional_accuracy_pct": 52.5,
+          "n": 1021
+        },
+        "6": {
+          "mae": 54.052,
+          "rmse": 81.758,
+          "wape_pct": 23.112,
+          "directional_accuracy_pct": 53.69,
+          "n": 1354
+        },
+        "7": {
+          "mae": 57.883,
+          "rmse": 88.235,
+          "wape_pct": 24.729,
+          "directional_accuracy_pct": 54.02,
+          "n": 1668
+        }
+      },
+      "price_quartile": {
+        "(24.999, 115.0]": {
+          "mae": 17.643,
+          "rmse": 25.899,
+          "wape_pct": 19.42,
+          "directional_accuracy_pct": 49.47,
+          "n": 2258
+        },
+        "(115.0, 195.0]": {
+          "mae": 35.076,
+          "rmse": 51.14,
+          "wape_pct": 21.466,
+          "directional_accuracy_pct": 49.61,
+          "n": 2042
+        },
+        "(195.0, 315.0]": {
+          "mae": 50.003,
+          "rmse": 69.445,
+          "wape_pct": 19.284,
+          "directional_accuracy_pct": 51.72,
+          "n": 2148
+        },
+        "(315.0, 1100.0]": {
+          "mae": 87.727,
+          "rmse": 117.243,
+          "wape_pct": 20.188,
+          "directional_accuracy_pct": 57.63,
+          "n": 2077
+        }
+      },
+      "volatile_20pct": {
+        "mae": 83.002,
+        "rmse": 108.008,
+        "wape_pct": 34.594,
+        "directional_accuracy_pct": 61.8,
+        "n": 3361
+      }
+    }
+  },
+  "data": {
+    "price_rows": 15177,
+    "weather_rows": 33498,
+    "panel_rows": 67308,
+    "missing_targets_by_horizon": {
+      "1": 4106,
+      "2": 7086,
+      "3": 7213,
+      "4": 7172,
+      "5": 7086,
+      "6": 4387,
+      "7": 1881
+    },
+    "train_rows": 51505,
+    "validation_rows": 7138,
+    "test_rows": 8525,
+    "train_origin_range": [
+      "2016-08-01",
+      "2023-12-28"
+    ],
+    "validation_origin_range": [
+      "2024-01-03",
+      "2024-12-30"
+    ],
+    "test_origin_range": [
+      "2025-01-01",
+      "2026-03-09"
+    ],
+    "checksums": {
+      "crop_district_mapping.csv": "a172c271da2e94ae4d7e20f2d1e12df50c171013844b97705b471d4513f31e01",
+      "forecast_7day_UPLOAD_TEMPLATE.csv": "cc0e2c77bcfafd2cfbe95b02193b6035fcd5ab3fac10fe79afe88ff8cd2acc48",
+      "historical_weather.csv": "124a750d7f338ad1b27d53d985fbd96c9b01e05373820a37711a65a2d4724261",
+      "prices.csv": "03fa2bc41a68f54adf602c659dca6c093e17f557b6bd1ea12326e4a67095a283"
+    },
+    "seed": 42,
+    "versions": {
+      "python": "3.14.4",
+      "pandas": "3.1.2",
+      "numpy": "2.5.5",
+      "scikit_learn": "1.9.1"
+    }
+  },
+  "selected_operational": "catboost_d4",
+  "weather_experiment_available": true
+}
