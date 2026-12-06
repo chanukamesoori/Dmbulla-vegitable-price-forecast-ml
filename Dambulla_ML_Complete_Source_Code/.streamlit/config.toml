@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#176544"
+backgroundColor = "#F6F8F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17332A"
+grayTextColor = "#4D6357"
+linkColor = "#155D41"
+borderColor = "#B7C7B9"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#E9EFE8"
+baseRadius = "0.55rem"
+buttonRadius = "0.55rem"
+headingFontSizes = ["2.4rem", "1.75rem", "1.25rem", "1.1rem", "1rem", "1rem"]

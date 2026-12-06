@@ -1,0 +1,83 @@
+/* The native widget theme is in .streamlit/config.toml. */
+.stMainBlockContainer {max-width: 1190px; padding: 4.25rem clamp(1rem, 4vw, 3.25rem) 3rem;}
+.masthead {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #103f32;
+    color: white;
+    padding: clamp(1.35rem, 3vw, 2.15rem);
+}
+.masthead::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 58%;
+    background: repeating-radial-gradient(ellipse at 115% 145%, transparent 0 15px, #91bb91 16px 17px, transparent 18px 29px);
+    opacity: .34;
+    mask-image: linear-gradient(90deg, transparent, black 50%);
+}
+.masthead h1 {font: 500 clamp(2rem, 3.35vw, 3.05rem)/1.06 Georgia, serif; letter-spacing: -.045em; color: white; padding: 0; margin: .45rem 0 .65rem; max-width: 90%;}
+.masthead p {margin: 0; line-height: 1.45;}
+.masthead .place {color: #d0e8b9; text-transform: uppercase; letter-spacing: .13em; font-size: .73rem; font-weight: 700;}
+.masthead .subtitle {font-weight: 650; color: #fff;}
+.masthead .intro {color: #e0eee4; font-size: .94rem;}
+.st-key-workspace [role="tablist"] {gap: clamp(.65rem, 3vw, 2rem);}
+.st-key-workspace [role="tab"] {min-height: 46px;}
+.st-key-entry, .st-key-outlook, .st-key-weather, .st-key-history, .st-key-evaluation {
+    background: #fff; border: 1px solid #d7e2d7; border-radius: 16px;
+    padding: clamp(.95rem, 2.25vw, 1.65rem);
+}
+.st-key-weather-file {background:#f0f5ed; border-radius:12px; padding:1rem 1.15rem;}
+.st-key-entry h3, .st-key-weather-file h3 {padding-top:0;}
+.st-key-workspace h2 {letter-spacing:-.035em; line-height:1.16;}
+.st-key-workspace label p {font-weight:600;}
+.st-key-workspace button {min-height: 40px;}
+.st-key-workspace button:focus-visible, .table-scroll:focus-visible {outline: 3px solid #176544; outline-offset: 2px;}
+.st-key-entry input::placeholder {color: #536559; opacity: 1;}
+.metric-grid {padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr)); gap:.75rem; margin:.1rem 0 .5rem;}
+.metric-grid > div {background:#fff; border:1px solid #d1ded1; border-top:3px solid #8ea895; border-radius:10px; padding:.9rem 1rem;}
+.metric-grid .featured {background:#e9f3e8; border-top-color:#176544;}
+.metric-grid dt {color:#4b6254; font-size:.86rem; line-height:1.35; font-weight:650;}
+.metric-grid dd {color:#143d2c; font-variant-numeric:tabular-nums; font-weight:700; line-height:1.25; font-size:clamp(1.15rem,1.8vw,1.55rem); letter-spacing:-.035em; margin:.4rem 0 0; overflow-wrap:anywhere;}
+.table-scroll {max-width:100%; overflow-x:auto; border:1px solid #cedbce; border-radius:9px;}
+.table-scroll table {width:100%; border:0; border-collapse:collapse; font-size:.92rem; font-variant-numeric:tabular-nums; color:#17332a;}
+.table-scroll th, .table-scroll td {padding:.65rem .85rem; border:0; border-bottom:1px solid #e1e9df; text-align:right;}
+.table-scroll th {background:#e9efe8; color:#254534; line-height:1.3; vertical-align:bottom;}
+.table-scroll th:first-child, .table-scroll td:first-child {text-align:left;}
+.table-scroll td {white-space:nowrap;}
+.table-scroll tr:nth-child(even) {background:#f8faf7;}
+.table-scroll tr:last-child td {border-bottom:0;}
+@media (max-width:700px) {
+    .stMainBlockContainer {padding:3.85rem .85rem 2rem;}
+    .masthead {border-radius:12px;}
+    .masthead h1 {max-width:100%;}
+    .st-key-workspace [role="tablist"] {display:grid; grid-template-columns:1fr 1fr 1.2fr; gap:.2rem; width:100%; height:auto;}
+    .st-key-workspace [role="tab"] {width:100%; height:auto; padding:.45rem .2rem; white-space:normal; line-height:1.2;}
+    .st-key-workspace [role="tab"] p {white-space:normal; line-height:1.2; font-size:.86rem;}
+    .st-key-weather-file {padding:.9rem;}
+}
+@media (max-width:420px) {
+    .metric-grid {grid-template-columns:1fr; gap:.4rem;}
+    .metric-grid > div {display:flex; align-items:center; justify-content:space-between; gap:.75rem; padding:.7rem .85rem; border-top-width:1px; border-left:3px solid #8ea895;}
+    .metric-grid .featured {border-left-color:#176544;}
+    .metric-grid dd {margin:0; text-align:right;}
+}
+.st-key-daily-table {background:white; border:1px solid #d7e2d7; border-radius:16px; padding:clamp(.95rem,2.25vw,1.65rem);}
+.st-key-workspace [data-testid="stCaptionContainer"], .st-key-workspace [data-testid="stCaptionContainer"] p {color:#4b6254;}
+/* The native transport hint uses whole MB. The dated caption gives the validated byte limit. */
+.st-key-entry [data-testid="stFileUploaderDropzoneInstructions"] {display:none;}
+.st-key-entry h2, .st-key-history h2, .st-key-weather h2 {padding-top:0;}
+.st-key-forecast_crop input[role="combobox"] {color:#163f2c; font-weight:700; font-size:1.08rem;}
+.st-key-workspace [data-testid="stCaptionContainer"] {opacity:1;}
+.st-key-workspace dl.metric-grid {padding-inline-start:0;}
+[class*="st-key-input_panel_"] {background:white; border-radius:12px;}
+[class*="st-key-input_panel_"] .st-key-entry {border:0; padding:0;}
+[class*="st-key-input_panel_"] summary {min-height:48px;}
+[class*="st-key-input_panel_"] summary p {font-weight:700; font-size:1.2rem;}
+@media (max-width:420px) {
+    .metric-grid > div {flex-wrap:wrap; row-gap:.2rem;}
+    .metric-grid dt {flex:1 1 7.5rem;}
+    .metric-grid dd {flex:0 0 auto; max-width:100%;}
+}
