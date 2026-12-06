@@ -24,8 +24,8 @@ Run `.venv/bin/python -m pytest -q` for model and validation tests. Run `.venv/b
 
 ## Public links
 
-GitHub repository: PENDING
+GitHub repository: https://github.com/chanukamesoori/Dmbulla-vegitable-price-forecast-ml
 
-Published dataset: PENDING
+Published dataset: https://www.kaggle.com/datasets/chanukarathnayaka/dambulla-vegetable-price-forecasting-dataset
 
-Deployed application: PENDING
+Deployed application: https://dambulla-vegetable-price-ml.streamlit.app/
